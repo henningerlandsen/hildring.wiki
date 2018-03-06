@@ -13,3 +13,6 @@ Library would have to be compiled for test or for production, code bloat, possib
 Classes can be substituted at compile time based on test flags. Less impact on code but still would require recompilation of all code to test.
 * **Avoid dependencies:**\
 Trying hard to avoid dependencies and settle with being able to test most classes. Keep to SRP.
+
+## Entity component system
+Currently the goal is not to create the ultimate ECS. Although very flexible and generic, that abstraction comes with a cost of complexity. The main goal now is to get the separation of concerns right while allowing a more concrete and rigid design hopefully gaining simplicity. 
