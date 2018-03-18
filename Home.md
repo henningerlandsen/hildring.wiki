@@ -19,4 +19,11 @@ Trying hard to avoid dependencies and settle with being able to test most classe
 * Use ctest? Seems to generate a lot of files in all directories. Hard to keep clean. Maybe use separate target and cmake `add_custom_command` to run the tests.
 
 ## Entity component system
-Currently the goal is not to create the ultimate ECS. Although very flexible and generic, that abstraction comes with a cost of complexity. The main goal now is to get the separation of concerns right while allowing a more concrete and rigid design hopefully gaining simplicity. 
+* Challenge is to keep it simple
+* Get a good separation of conserns
+
+### Concepts
+* Entity
+* Component
+* System
+
